@@ -1,3 +1,5 @@
+import exceptions.InsufficientBalanceException;
+import exceptions.InvalidAmountException;
 import org.junit.Test;
 
 import static org.junit.Assert.*;
@@ -30,7 +32,7 @@ public class AccountTest{
 
     @Test
 
-    public void testThatAccountCanDepositMoney(){
+    public void testThatAccountCanDepositMoney() throws InvalidAmountException {
         Account acc = new Account("0073088793", "085213");
 
         acc.deposit(5000);
@@ -41,7 +43,7 @@ public class AccountTest{
 
 
     @Test
-    public void testThatAccountCanDepositMoneyMultipleTimes(){
+    public void testThatAccountCanDepositMoneyMultipleTimes() throws InvalidAmountException {
         Account acc = new Account("0073088793", "085213");
 
         acc.deposit(5000);
@@ -60,7 +62,7 @@ public class AccountTest{
     }
 
     @Test
-    public void testThtTheAccountCanWithdrawMoney(){
+    public void testThtTheAccountCanWithdrawMoney() throws InvalidAmountException, InsufficientBalanceException {
         Account acc = new Account("0073088793", "085213");
 
         acc.deposit(10000);
@@ -70,7 +72,7 @@ public class AccountTest{
     }
 
     @Test
-    public void testThatAccountCannotWithdrawInvalidAmount() {
+    public void testThatAccountCannotWithdrawInvalidAmount() throws InvalidAmountException {
         Account acc = new Account("0073088793", "085213");
 
 
@@ -93,7 +95,7 @@ public class AccountTest{
 
 
     @Test
-    public void testThatAccountCanTransferMoney() {
+    public void testThatAccountCanTransferMoney() throws InvalidAmountException, InsufficientBalanceException {
         Account sender = new Account("0073088793", "085213");
         Account receiver = new Account("0987654321", "332456");
 

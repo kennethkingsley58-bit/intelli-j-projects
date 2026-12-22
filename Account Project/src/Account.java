@@ -1,3 +1,8 @@
+import exceptions.InvalidAmountException;
+import exceptions.InsufficientBalanceException;
+import exceptions.WrongPinException;
+
+
 public class Account{
 
 
@@ -22,20 +27,20 @@ public class Account{
         return balance;
     }
 
-    public void deposit(int amount){
+    public void deposit(int amount) throws InvalidAmountException {
         if (amount <= 0) {
-            throw new IllegalArgumentException("Deposit amount must be greater than zero");
+            throw new InvalidAmountException("Deposit amount must be greater than zero");
         }
         balance += amount;
     }
 
 
-    public void withdraw(int amount){
+    public void withdraw(int amount)throws InvalidAmountException, InsufficientBalanceException {
         if (amount <= 0){
-            throw new IllegalArgumentException("Withdrawal amount must be greater than zero");
+            throw new InvalidAmountException("Withdrawal amount must be greater than zero");
         }
         if (amount > balance){
-            throw new IllegalArgumentException("Insufficient balance");
+            throw new InsufficientBalanceException("Insufficient Funds");
         }
         balance -= amount;
     }
@@ -45,7 +50,9 @@ public class Account{
     }
 
 
-    public void transferTo(Account recipient, int amount){
+
+
+    public void transferTo(Account recipient, int amount) throws InvalidAmountException, InsufficientBalanceException {
         if (recipient == null) {
             throw new IllegalArgumentException("Recipient cannot be null");
         }
