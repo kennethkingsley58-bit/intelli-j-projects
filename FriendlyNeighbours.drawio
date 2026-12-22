@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="tnGydqyzgFFxbcrFvvS0">
+    <mxGraphModel dx="1414" dy="789" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-2" parent="1" style="swimlane;startSize=0;" value="" vertex="1">
+          <mxGeometry height="850" width="240" x="480" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-5" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Register Neighbour" vertex="1">
+          <mxGeometry height="30" width="170" x="35" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-6" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Create Contribution" vertex="1">
+          <mxGeometry height="30" width="170" x="35" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-7" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Set Contribution Amount" vertex="1">
+          <mxGeometry height="30" width="170" x="35" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-8" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="View Contribution and depts" vertex="1">
+          <mxGeometry height="30" width="170" x="35" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-9" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Record payment" vertex="1">
+          <mxGeometry height="30" width="170" x="30" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-10" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Generate Contribution Report" vertex="1">
+          <mxGeometry height="30" width="170" x="35" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-11" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="View Contribution Details" vertex="1">
+          <mxGeometry height="30" width="170" x="35" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-12" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Make Payment" vertex="1">
+          <mxGeometry height="30" width="170" x="30" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-14" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="View PAyment history" vertex="1">
+          <mxGeometry height="30" width="170" x="30" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-13" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="View Group payment STatus" vertex="1">
+          <mxGeometry height="20" width="170" x="30" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-15" parent="lYs2x1R_GUGNZvnsEVv2-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Download payment REceipt" vertex="1">
+          <mxGeometry height="20" width="170" x="35" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Admisnistrator" vertex="1">
+          <mxGeometry height="80" width="120" x="160" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="Neighbours&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="120" x="170" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-17" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="lYs2x1R_GUGNZvnsEVv2-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.0005" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="177.5" />
+            </Array>
+            <mxPoint x="400" y="680" as="sourcePoint" />
+            <mxPoint x="370" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-18" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="lYs2x1R_GUGNZvnsEVv2-6" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0207" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="265" />
+            </Array>
+            <mxPoint x="290" y="410" as="sourcePoint" />
+            <mxPoint x="525" y="193" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-19" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0155" as="geometry">
+            <Array as="points">
+              <mxPoint x="305" y="330" />
+            </Array>
+            <mxPoint x="285" y="400" as="sourcePoint" />
+            <mxPoint x="510" y="335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-20" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lYs2x1R_GUGNZvnsEVv2-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="340" y="425" as="sourcePoint" />
+            <mxPoint x="390" y="375" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-21" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lYs2x1R_GUGNZvnsEVv2-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="505" />
+            </Array>
+            <mxPoint x="290" y="410" as="sourcePoint" />
+            <mxPoint x="520" y="435" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-22" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-3" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="lYs2x1R_GUGNZvnsEVv2-10" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0633" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="580" />
+            </Array>
+            <mxPoint x="290" y="410" as="sourcePoint" />
+            <mxPoint x="525" y="515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-23" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lYs2x1R_GUGNZvnsEVv2-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="655" />
+            </Array>
+            <mxPoint x="400" y="680" as="sourcePoint" />
+            <mxPoint x="450" y="630" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-24" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="lYs2x1R_GUGNZvnsEVv2-12" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.0303" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="750" />
+            </Array>
+            <mxPoint x="300" y="760" as="sourcePoint" />
+            <mxPoint x="525" y="665" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-25" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lYs2x1R_GUGNZvnsEVv2-14" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.019" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="815" />
+            </Array>
+            <mxPoint x="300" y="760" as="sourcePoint" />
+            <mxPoint x="520" y="753" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-26" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="lYs2x1R_GUGNZvnsEVv2-13" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.021" as="geometry">
+            <Array as="points">
+              <mxPoint x="270" y="900" />
+            </Array>
+            <mxPoint x="300" y="760" as="sourcePoint" />
+            <mxPoint x="520" y="825" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYs2x1R_GUGNZvnsEVv2-27" edge="1" parent="1" source="lYs2x1R_GUGNZvnsEVv2-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="lYs2x1R_GUGNZvnsEVv2-15" value="">
+          <mxGeometry height="50" relative="1" width="50" x="0.005" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="950" />
+            </Array>
+            <mxPoint x="282" y="788" as="sourcePoint" />
+            <mxPoint x="520" y="915" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
